@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 100" width="720" height="100" role="img" aria-label="Falling code" style="background:none;background-color:transparent">
+  <g font-family="IBM Plex Mono, Consolas, ui-monospace, monospace" font-size="11">
+    <text x="8" y="0" fill="#1793D1" opacity="0.95">
+      <animate attributeName="y" from="-45" to="130" dur="2.8s" repeatCount="indefinite"/>
+      <tspan x="8" dy="0">101</tspan><tspan x="8" dy="14">010</tspan><tspan x="8" dy="14">{};</tspan>
+    </text>
+    <text x="56" y="0" fill="#3ecf8e" opacity="0.75">
+      <animate attributeName="y" from="-55" to="140" dur="3.2s" begin="0.4s" repeatCount="indefinite"/>
+      <tspan x="56" dy="0">0x</tspan><tspan x="56" dy="14">AF2</tspan><tspan x="56" dy="14">;</tspan>
+    </text>
+    <text x="104" y="0" fill="#1793D1" opacity="0.9">
+      <animate attributeName="y" from="-35" to="125" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
+      <tspan x="104" dy="0">&lt;/&gt;</tspan><tspan x="104" dy="14">101</tspan>
+    </text>
+    <text x="152" y="0" fill="#1793D1" opacity="0.85">
+      <animate attributeName="y" from="-50" to="135" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+      <tspan x="152" dy="0">||</tspan><tspan x="152" dy="14">01</tspan>
+    </text>
+    <text x="200" y="0" fill="#3ecf8e" opacity="0.7">
+      <animate attributeName="y" from="-45" to="130" dur="3s" begin="0.1s" repeatCount="indefinite"/>
+      <tspan x="200" dy="0">fn()</tspan><tspan x="200" dy="14">{</tspan>
+    </text>
+    <text x="248" y="0" fill="#1793D1" opacity="0.9">
+      <animate attributeName="y" from="-38" to="125" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+      <tspan x="248" dy="0">git</tspan><tspan x="248" dy="14">++</tspan>
+    </text>
+    <text x="296" y="0" fill="#1793D1" opacity="0.8">
+      <animate attributeName="y" from="-55" to="138" dur="2.9s" begin="0.3s" repeatCount="indefinite"/>
+      <tspan x="296" dy="0">110</tspan><tspan x="296" dy="14">010</tspan><tspan x="296" dy="14">1</tspan>
+    </text>
+    <text x="344" y="0" fill="#3ecf8e" opacity="0.65">
+      <animate attributeName="y" from="-40" to="128" dur="3.4s" begin="1s" repeatCount="indefinite"/>
+      <tspan x="344" dy="0">#</tspan><tspan x="344" dy="14">def</tspan>
+    </text>
+    <text x="392" y="0" fill="#1793D1" opacity="0.92">
+      <animate attributeName="y" from="-32" to="120" dur="2.1s" begin="0.5s" repeatCount="indefinite"/>
+      <tspan x="392" dy="0">$</tspan><tspan x="392" dy="14">make</tspan>
+    </text>
+    <text x="440" y="0" fill="#1793D1" opacity="0.78">
+      <animate attributeName="y" from="-50" to="135" dur="2.7s" begin="0.15s" repeatCount="indefinite"/>
+      <tspan x="440" dy="0">[]</tspan><tspan x="440" dy="14">::</tspan>
+    </text>
+    <text x="488" y="0" fill="#3ecf8e" opacity="0.72">
+      <animate attributeName="y" from="-48" to="132" dur="3.1s" begin="0.7s" repeatCount="indefinite"/>
+      <tspan x="488" dy="0">0</tspan><tspan x="488" dy="14">1</tspan><tspan x="488" dy="14">0</tspan>
+    </text>
+    <text x="536" y="0" fill="#1793D1" opacity="0.88">
+      <animate attributeName="y" from="-40" to="128" dur="2.5s" begin="0.9s" repeatCount="indefinite"/>
+      <tspan x="536" dy="0">cmake</tspan><tspan x="536" dy="14">--</tspan>
+    </text>
+    <text x="584" y="0" fill="#1793D1" opacity="0.82">
+      <animate attributeName="y" from="-48" to="135" dur="2.3s" begin="0.25s" repeatCount="indefinite"/>
+      <tspan x="584" dy="0">exit</tspan><tspan x="584" dy="14">0</tspan>
+    </text>
+    <text x="632" y="0" fill="#3ecf8e" opacity="0.68">
+      <animate attributeName="y" from="-45" to="130" dur="3.3s" begin="1.2s" repeatCount="indefinite"/>
+      <tspan x="632" dy="0">rain</tspan><tspan x="632" dy="14">()</tspan>
+    </text>
+    <text x="680" y="0" fill="#1793D1" opacity="0.9">
+      <animate attributeName="y" from="-38" to="125" dur="2.6s" begin="0.55s" repeatCount="indefinite"/>
+      <tspan x="680" dy="0">010</tspan><tspan x="680" dy="14">11</tspan>
+    </text>
+  </g>
+</svg>
